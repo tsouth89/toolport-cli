@@ -1,0 +1,14 @@
+[package]
+name = "toolport"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Companion CLI for Toolport, the local MCP gateway with lazy tool discovery."
+license = "MIT"
+homepage = "https://toolport.app"
+repository = "https://github.com/tsouth89/toolport-cli"
+readme = "README.md"
+keywords = ["mcp", "gateway", "cli", "ai", "tools"]
+categories = ["command-line-utilities"]
+
+[dependencies]
