@@ -16,8 +16,8 @@ toolport --help
 ## Links
 
 - **App and docs:** https://toolport.app
-- **Token-savings benchmark:** https://github.com/tsouth89/toolport-benchmarks
-- **OpenAPI-to-MCP server:** https://github.com/tsouth89/toolport-openapi-mcp
+- **Token-savings benchmark:** https://github.com/btsouth/toolport-benchmarks
+- **OpenAPI-to-MCP server:** https://github.com/btsouth/toolport-openapi-mcp
 
 ## License
 
